@@ -1,0 +1,13 @@
+{
+  "name": "today-eat-wheel-uniapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "今天吃啥大转盘 - uni-app 版本",
+  "scripts": {
+    "dev:h5": "echo \"请使用 HBuilderX 导入项目并运行到 H5 / 微信小程序\"",
+    "dev:mp-weixin": "echo \"请使用 HBuilderX 运行到微信开发者工具\""
+  },
+  "dependencies": {
+    "vue": "^2.6.14"
+  }
+}
